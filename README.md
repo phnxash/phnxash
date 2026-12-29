@@ -1,39 +1,56 @@
 # Hi, I'm Ashish 👋
 
-I'm a first-year **B.Tech Computer Science** student at **SRM University-AP**. I learn best by building things myself and by fixing real problems in open-source projects. Most of what you'll find here started as "how does this actually work?" and turned into a small project.
+First-year **B.Tech Computer Science** student at **SRM University-AP** and an aspiring AI engineer. I learn by building things and by fixing real problems in open-source projects.
 
-## 🧑‍💻 About me
+**6 merged pull requests in 6 projects** · **[A live app you can try](https://smart-mail-app-n3nd.onrender.com/#tester)** · **A GitHub Action for CODEOWNERS files**
 
-- 💻 **Languages:** C, C++ and Python
-- 🤖 **Interests:** AI and machine learning. I'm an aspiring AI engineer, building strong coding foundations first
-- 🌱 **Learning right now:** data structures, clean project structure, testing, and Git workflows
-- 🔧 **Open source:** making my first contributions, starting with documentation and small fixes
-- 🎯 **Goal:** get comfortable with large, real-world codebases and take part in programs like Google Summer of Code
+## 🛠️ Tech stack
 
-## 📂 Projects
+<picture><img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"></picture>
+<picture><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"></picture>
+<picture><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></picture>
+<picture><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></picture>
+<picture><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></picture>
 
-### [contact-directory](https://github.com/ashishvegesna-crypto/contact-directory)
-A menu-driven contact directory written in C. It's split into a shared library, validates every input, lets you search contacts, and saves to a file safely so nothing gets lost.
+## 🚀 Featured: Smart Mail
 
-### [c-learning-projects](https://github.com/ashishvegesna-crypto/c-learning-projects)
-My collection of C projects, built while learning the language:
+A mail app that helps students catch the deadlines in their college email. It sorts Gmail in the browser and is covered by unit tests and more than 100 browser tests.
 
-- **🧬 Game of Life:** Conway's Game of Life in the terminal on an 80 × 44 grid, with 12 starting patterns (including a glider gun and a repeatable random "soup"), wrap-around edges, loop detection, cells that change colour as they age, save/load of worlds, and a population graph at the end.
-- **📚 Library:** a terminal book library where you can add, edit, sort, search and remove books, and borrow and return them (up to 3 per reader). Everything is saved to a file.
-- **🧪 Practice:** about 70 small programs, one idea each: input and output, maths, arrays, sorting and searching, strings, structs, files, menus and simple games.
+<a href="https://smart-mail-app-n3nd.onrender.com/#tester"><img src="https://raw.githubusercontent.com/phnxash/smart-mail/main/docs/images/today-desktop.png" width="90%" alt="Smart Mail's Today screen showing deadlines"></a>
 
-## 🌍 Open source
+**[Try the demo, no sign-in](https://smart-mail-app-n3nd.onrender.com/#tester)** · [Code](https://github.com/phnxash/smart-mail) · [Case study](https://smart-mail-app-n3nd.onrender.com/case-study.html)
 
-- **[SymPy](https://github.com/sympy/sympy):** my first contribution, fixing typos in the Laplace transform documentation ([#31861](https://github.com/sympy/sympy/pull/31861))
+## 🔍 codeowners-doctor
 
-More contributions coming soon. I'm always looking for beginner-friendly issues to work on.
+Finds mistakes in GitHub CODEOWNERS files before they silently stop review requests. On its first test run against real projects, it found a rule in Grafana's file that could never apply. [See the code](https://github.com/phnxash/codeowners-doctor)
+
+## 🌍 Merged pull requests
+
+| Project | What I fixed |
+| --- | --- |
+| hestiacp | [Missing names in the activity log](https://github.com/hestiacp/hestiacp/pull/6236) |
+| openstatus | [Imported maintenance updates running together](https://github.com/openstatusHQ/openstatus/pull/3330) |
+| NextCommunity | [A tie being shown as a win](https://github.com/NextCommunity/NextCommunity.github.io/pull/731) |
+| securityspy | [Home Assistant 2026.12 deprecation](https://github.com/JoshADC/securityspy/pull/15) |
+| ha-energiedaten | [Home Assistant 2026.12 deprecation](https://github.com/energiedaten-at/ha-energiedaten/pull/10) |
+| codemind | [CODEOWNERS section headers read as file paths](https://github.com/Tuhin-SnapD/codemind/pull/23) |
+
+## 📂 More projects
+
+- **[contact-directory](https://github.com/phnxash/contact-directory):** a menu-driven contact directory in C with a shared library, input validation, search and safe file saving.
+- **[c-learning-projects](https://github.com/phnxash/c-learning-projects):** Conway's Game of Life, a terminal book library and about 70 small practice programs.
+
+## 📊 GitHub stats
+
+<picture><img src="./profile/stats.svg" alt="GitHub stats"></picture>
+<picture><img src="./profile/top-langs.svg" alt="Top languages"></picture>
+
+## 🎯 Right now
+
+Learning data structures, clean project structure, testing and Git workflows. Working towards Google Summer of Code.
 
 ## ❤️ Support my work
 
-I'm a student building and contributing in my free time, and I'd be really grateful for any support. If something I've made or fixed helped you, you can sponsor me through **[GitHub Sponsors](https://github.com/sponsors/phnxash)**.
-
-Donations of any size are welcome. **Even a small, one-time sponsorship genuinely helps.** It lets me spend more of my time learning, building, and contributing to open source.
+I build and contribute in my free time. If something I've made or fixed helped you, even a small one-time sponsorship helps me keep going.
 
 [![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/phnxash)
-
-Thank you for stopping by! 🙌
