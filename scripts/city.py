@@ -16,8 +16,8 @@ NAME = "Ashish Vegesna"
 TAGLINE = "CS student · Open-source contributor · Aspiring AI engineer"
 
 W, H = 1200, 740
-HW, HH = 18, 9  # half width and half height of one ground tile
-X0, Y0 = 190, 150
+# Set by frame(): half width and height of one ground tile, origin and scale.
+HW, HH, X0, Y0, K = 18, 9, 190, 150, 1.0
 
 QUERY = """query($u:String!,$q:String!){
   user(login:$u){contributionsCollection{contributionCalendar{
@@ -45,6 +45,24 @@ def fetch():
     return weeks, calendar["totalContributions"], reply["data"]["search"]["issueCount"]
 
 
+def active_weeks(weeks):
+    """The most recent stretch holding 90% of the year's work (at least 10 weeks)."""
+    weekly = [sum(count for _, count in week) for week in weeks]
+    wanted = 0.9 * sum(weekly)
+    n = next((n for n in range(1, len(weeks) + 1) if sum(weekly[-n:]) >= wanted), len(weeks))
+    return weeks[-max(10, n):]
+
+
+def frame(n):
+    """Size the city so that n weeks fill the picture."""
+    global HW, HH, X0, Y0, K
+    HW = min(44.0, 1000 / (n + 10))
+    HH = HW / 2
+    K = HW / 18
+    X0 = W / 2 - (n - 9) * HW / 2
+    Y0 = 205
+
+
 def pt(i, j, z=0):
     """Ground position (week i, weekday j, height z) to screen position."""
     return X0 + (i - j) * HW, Y0 + (i + j) * HH - z
@@ -70,8 +88,8 @@ def box(i, j, di, dj, z, h, colour):
 def windows(i, j, size, h, rng):
     """Lit windows on both visible faces of a tall building."""
     out = []
-    floor = 7
-    while floor + 5 < h - 3:
+    floor = 7 * K
+    while floor + 5 * K < h - 3 * K:
         for face in ("left", "right"):
             for u in (0.18, 0.6):
                 if rng.random() > 0.55:
@@ -80,7 +98,7 @@ def windows(i, j, size, h, rng):
                     a, b = (i + u * size, j + size), (i + (u + 0.22) * size, j + size)
                 else:
                     a, b = (i + size, j + u * size), (i + size, j + (u + 0.22) * size)
-                quad = [pt(*a, floor + 5), pt(*b, floor + 5), pt(*b, floor), pt(*a, floor)]
+                quad = [pt(*a, floor + 5 * K), pt(*b, floor + 5 * K), pt(*b, floor), pt(*a, floor)]
                 blink = ""
                 if rng.random() < 0.18:
                     blink = (f'><animate attributeName="opacity" values=".9;.15;.9" '
@@ -88,7 +106,7 @@ def windows(i, j, size, h, rng):
                              f'repeatCount="indefinite"/></polygon')
                 window = poly(quad, "#ffeab5", ' opacity=".8"')
                 out.append(window.replace("/>", blink + ">") if blink else window)
-        floor += 10
+        floor += 10 * K
     return "".join(out)
 
 
@@ -99,41 +117,41 @@ def city(weeks, rng):
     colours = ["#8a55a6", "#c0628f", "#ee8272", "#ffc98a"]
     cells = [(i, day, count) for i, week in enumerate(weeks) for day, count in week]
     cells.sort(key=lambda cell: cell[0] + cell[1])  # back to front
-    out = [box(-0.5, -0.5, len(weeks) + 1, 8, -16, 16, "#2b2150")]
+    out = [box(-0.5, -0.5, len(weeks) + 1, 8, -16 * K, 16 * K, "#2b2150")]
     for i, j, count in cells:
         if not count:
-            out.append(box(i + 0.09, j + 0.09, 0.82, 0.82, 0, 3, "#3d2f6b"))
+            out.append(box(i + 0.09, j + 0.09, 0.82, 0.82, 0, 3 * K, "#3d2f6b"))
             continue
-        height = 10 + 78 * (min(count, cap) / cap) ** 0.6
+        height = (10 + 68 * (min(count, cap) / cap) ** 0.6) * K
         colour = colours[sum(count > cut for cut in cuts)]
         out.append(box(i + 0.09, j + 0.09, 0.82, 0.82, 0, height, colour))
-        if height > 24:
+        if height > 24 * K:
             out.append(windows(i + 0.09, j + 0.09, 0.82, height, rng))
     return "".join(out)
 
 
 def railway(length):
     """An elevated line in front of the city, with a train looping along it."""
-    out = [box(i, 8.75, 0.22, 0.22, -16, 22, "#4a3a78") for i in range(-1, length + 2, 3)]
-    out.append(box(-2, 8.4, length + 4, 0.9, 6, 3, "#6a558f"))
+    out = [box(i, 8.75, 0.22, 0.22, -16 * K, 22 * K, "#4a3a78") for i in range(-1, length + 2, 3)]
+    out.append(box(-2, 8.4, length + 4, 0.9, 6 * K, 3 * K, "#6a558f"))
     for edge in (8.55, 9.15):
-        (x1, y1), (x2, y2) = pt(-2, edge, 9), pt(length + 2, edge, 9)
+        (x1, y1), (x2, y2) = pt(-2, edge, 9 * K), pt(length + 2, edge, 9 * K)
         out.append(f'<path d="M{x1} {y1}L{x2} {y2}" stroke="#d9c6ee" stroke-width="1.2"/>')
 
     cars = []
-    for n in range(5):
-        i, engine = n * 1.65, n == 4
+    for n in range(4):
+        i, engine = n * 1.65, n == 3
         colour = "#ffb36b" if engine else "#f4ecff"
-        cars.append(box(i, 8.45, 1.5, 0.8, 10, 17, colour))
-        cars.append(box(i + 0.1, 8.55, 1.3, 0.6, 27, 3, "#e56f7d"))
+        cars.append(box(i, 8.45, 1.5, 0.8, 10 * K, 17 * K, colour))
+        cars.append(box(i + 0.1, 8.55, 1.3, 0.6, 27 * K, 3 * K, "#e56f7d"))
         for u in (0.12, 0.45, 0.78) if not engine else (0.55,):
             a, b = i + u * 1.5, i + (u + (0.2 if not engine else 0.32)) * 1.5
-            cars.append(poly([pt(a, 9.25, 23), pt(b, 9.25, 23), pt(b, 9.25, 16), pt(a, 9.25, 16)], "#453a7a"))
-    hx, hy = pt(5 * 1.65 - 0.1, 8.85, 17)
+            cars.append(poly([pt(a, 9.25, 23 * K), pt(b, 9.25, 23 * K), pt(b, 9.25, 16 * K), pt(a, 9.25, 16 * K)], "#453a7a"))
+    hx, hy = pt(4 * 1.65 - 0.1, 8.85, 17 * K)
     cars.append(f'<circle cx="{hx}" cy="{hy}" r="15" fill="url(#lamp)"/>'
                 f'<circle cx="{hx}" cy="{hy}" r="2.6" fill="#fffbe6"/>')
 
-    start, run = -10, length + 14
+    start, run = -9, length + 13
     sx, sy = start * HW, start * HH
     ex, ey = (start + run) * HW, (start + run) * HH
     out.append(
@@ -145,7 +163,7 @@ def railway(length):
 
 def phoenix(rng):
     """A bird of fire crossing the sky, trailing embers."""
-    path = "M-140 430C60 90 330 40 520 120C700 196 800 300 1360 170"
+    path = "M-140 470C60 240 330 205 520 245C720 290 900 310 1360 200"
     dur = 13
     motion = (f'<animateMotion dur="{dur}s" repeatCount="indefinite" path="{path}" '
               'rotate="auto" begin="{begin}s"/>')
@@ -207,14 +225,17 @@ def render(weeks, total, merged):
         for _ in range(80)
     )
     stats = [(total, "contributions in the last year"),
-             (merged, "merged pull requests in other projects"),
+             (merged, "merged PRs in other projects"),
              (longest_streak(weeks), "day longest streak")]
+    shown = active_weeks(weeks)
+    frame(len(shown))
     panel = "".join(
-        f'<text x="48" y="{562 + 62 * n}" font-size="44" font-weight="700" fill="{colour}">{value}</text>'
-        f'<text x="50" y="{582 + 62 * n}" font-size="16" opacity=".85">{label}</text>'
+        f'<text x="1152" y="{548 + 76 * n}" text-anchor="end" font-size="50" font-weight="700" '
+        f'style="fill:{colour}">{value}</text>'
+        f'<text x="1152" y="{574 + 76 * n}" text-anchor="end" font-size="23" opacity=".9">{label}</text>'
         for n, ((value, label), colour) in enumerate(zip(stats, ["#ffc98a", "#ee8272", "#d9a7ff"]))
     )
-    length = len(weeks)
+    length = len(shown)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{NAME}: a 3D city built from {total} contributions, with a train running past and a phoenix flying over">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120d2b"/><stop offset=".6" stop-color="#2a1b4d"/><stop offset="1" stop-color="#5b2d62"/></linearGradient>
@@ -228,9 +249,10 @@ def render(weeks, total, merged):
 {stars}
 <circle cx="128" cy="96" r="96" fill="url(#lamp)"/>
 <circle cx="128" cy="96" r="38" fill="#ffe3bd"/>
-<text x="1152" y="76" text-anchor="end" font-size="56" font-weight="700">{NAME}</text>
-<text x="1152" y="112" text-anchor="end" font-size="21" opacity=".9">{TAGLINE}</text>
-{city(weeks, rng)}
+<text x="1152" y="74" text-anchor="end" font-size="64" font-weight="700">{NAME}</text>
+<text x="1152" y="116" text-anchor="end" font-size="27" opacity=".92">{TAGLINE}</text>
+<text x="1152" y="152" text-anchor="end" font-size="22" opacity=".65">Each tower is one day · my last {length} weeks</text>
+{city(shown, rng)}
 {railway(length)}
 {phoenix(rng)}
 {panel}
