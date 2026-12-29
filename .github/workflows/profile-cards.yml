@@ -2,7 +2,7 @@ name: Update profile cards
 on:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-cards.yml", "scripts/city.py"]
+    paths: [".github/workflows/profile-cards.yml", "city/**"]
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
@@ -13,13 +13,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Draw the contribution city
+      - name: Fetch contribution data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CITY_USER: ${{ github.repository_owner }}
         run: |
           mkdir -p profile
-          python3 scripts/city.py profile/city.svg
+          python3 city/fetch.py profile/data.json
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
@@ -36,6 +36,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile
           git diff --cached --quiet || git commit -m "Update profile cards"
           git push
