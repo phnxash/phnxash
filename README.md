@@ -1,4 +1,7 @@
-<picture><img src="./profile/header.svg" alt="Ashish Vegesna: CS student, open-source contributor, aspiring AI engineer" width="100%"></picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/phnxash/phnxash/output/city-small.webp">
+  <img src="https://raw.githubusercontent.com/phnxash/phnxash/output/city.webp" alt="Ashish Vegesna: a phoenix flying over a lit-up city by a river at night" width="100%">
+</picture>
 
 # Hi, I'm Ashish 👋
 
