@@ -1,8 +1,21 @@
+<picture><img src="./profile/header.svg" alt="Ashish Vegesna: CS student, open-source contributor, aspiring AI engineer" width="100%"></picture>
+
 # Hi, I'm Ashish 👋
 
 First-year **B.Tech Computer Science** student at **SRM University-AP** and an aspiring AI engineer. I learn by building things and by fixing real problems in open-source projects.
 
 **6 merged pull requests in 6 projects** · **[A live app you can try](https://smart-mail-app-n3nd.onrender.com/#tester)** · **A GitHub Action for CODEOWNERS files**
+
+## 💖 Sponsored
+
+<table>
+<tr>
+<td><a href="https://github.com/jbampton"><img src="https://github.com/jbampton.png?size=160" width="80" alt="jbampton"></a></td>
+<td>Thank you <a href="https://github.com/jbampton"><b>@jbampton</b></a>, my first GitHub sponsor, for backing my work! 🙌<br>I build and contribute in my free time, and even a small one-time sponsorship helps me keep going.</td>
+</tr>
+</table>
+
+[![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor_me-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/phnxash)
 
 ## 🛠️ Tech stack
 
@@ -61,9 +74,3 @@ Finds mistakes in GitHub CODEOWNERS files before they silently stop review reque
 ## 🎯 Right now
 
 Learning data structures, clean project structure, testing and Git workflows. Working towards Google Summer of Code.
-
-## ❤️ Support my work
-
-I build and contribute in my free time. If something I've made or fixed helped you, even a small one-time sponsorship helps me keep going.
-
-[![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/phnxash)

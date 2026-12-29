@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ashish Vegesna: computer science student, open-source contributor, aspiring AI engineer">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1b1438"/><stop offset=".55" stop-color="#4b2a6b"/><stop offset=".85" stop-color="#a44f7c"/><stop offset="1" stop-color="#e58a6f"/>
+</linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd9a8" stop-opacity=".8"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0d2"/><stop offset="1" stop-color="#ffb38a"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="320" rx="18"/></clipPath>
+</defs>
+<style>
+.s{fill:#fff;animation:t 4s ease-in-out infinite}
+@keyframes t{0%,100%{opacity:.2}50%{opacity:.95}}
+@media (prefers-reduced-motion:reduce){.s{animation:none;opacity:.7}}
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}
+</style>
+<g clip-path="url(#r)">
+<rect width="1200" height="320" fill="url(#sky)"/>
+<circle class="s" cx="683" cy="52" r="1.3" style="animation-delay:2.6s"/><circle class="s" cx="168" cy="38" r="1.3" style="animation-delay:2.3s"/><circle class="s" cx="1059" cy="68" r="1" style="animation-delay:0.3s"/><circle class="s" cx="876" cy="31" r="1" style="animation-delay:0.4s"/><circle class="s" cx="889" cy="29" r="1.8" style="animation-delay:0.5s"/><circle class="s" cx="477" cy="29" r="1.8" style="animation-delay:2.3s"/><circle class="s" cx="390" cy="40" r="1.8" style="animation-delay:2.3s"/><circle class="s" cx="148" cy="29" r="1.8" style="animation-delay:0.8s"/><circle class="s" cx="1108" cy="123" r="1.3" style="animation-delay:1.9s"/><circle class="s" cx="948" cy="106" r="1.3" style="animation-delay:1.0s"/><circle class="s" cx="1095" cy="140" r="1.3" style="animation-delay:2.9s"/><circle class="s" cx="609" cy="32" r="1" style="animation-delay:2.0s"/><circle class="s" cx="883" cy="24" r="1.8" style="animation-delay:0.3s"/><circle class="s" cx="1162" cy="94" r="1.3" style="animation-delay:2.8s"/><circle class="s" cx="1037" cy="130" r="1" style="animation-delay:3.4s"/><circle class="s" cx="932" cy="86" r="1.8" style="animation-delay:1.5s"/><circle class="s" cx="730" cy="19" r="1.3" style="animation-delay:1.4s"/><circle class="s" cx="608" cy="47" r="1.8" style="animation-delay:1.0s"/><circle class="s" cx="820" cy="141" r="1" style="animation-delay:0.7s"/><circle class="s" cx="842" cy="85" r="1" style="animation-delay:3.3s"/><circle class="s" cx="1146" cy="85" r="1.8" style="animation-delay:1.7s"/><circle class="s" cx="380" cy="52" r="1" style="animation-delay:2.6s"/><circle class="s" cx="44" cy="138" r="1.8" style="animation-delay:0.7s"/><circle class="s" cx="597" cy="15" r="1" style="animation-delay:1.7s"/><circle class="s" cx="1075" cy="27" r="1.3" style="animation-delay:3.6s"/><circle class="s" cx="1165" cy="114" r="1.3" style="animation-delay:1.6s"/><circle class="s" cx="410" cy="31" r="1" style="animation-delay:1.8s"/><circle class="s" cx="20" cy="52" r="1.8" style="animation-delay:0.4s"/><circle class="s" cx="764" cy="20" r="1" style="animation-delay:3.5s"/><circle class="s" cx="790" cy="52" r="1.8" style="animation-delay:1.0s"/><circle class="s" cx="1019" cy="133" r="1.3" style="animation-delay:1.9s"/><circle class="s" cx="195" cy="50" r="1" style="animation-delay:3.0s"/><circle class="s" cx="1132" cy="20" r="1.8" style="animation-delay:1.2s"/><circle class="s" cx="1049" cy="98" r="1.8" style="animation-delay:0.9s"/><circle class="s" cx="79" cy="21" r="1.3" style="animation-delay:1.9s"/>
+<circle cx="985" cy="170" r="150" fill="url(#glow)"/>
+<circle cx="985" cy="170" r="66" fill="url(#sun)"/>
+<path d="M0 250 L150 208 L280 246 L430 196 L600 258 L760 218 L890 244 L1030 188 L1200 236 L1200 320 L0 320Z" fill="#6d3a72" opacity=".9"/>
+<path d="M0 284 L190 240 L370 290 L540 250 L720 296 L930 236 L1080 278 L1200 256 L1200 320 L0 320Z" fill="#3a2355"/>
+<path d="M0 306 C200 276 380 318 620 300 C850 282 1000 316 1200 294 L1200 320 L0 320Z" fill="#191233"/>
+<text x="64" y="122" font-size="72" font-weight="700">Ashish Vegesna</text>
+<text x="68" y="170" font-size="26" opacity=".92">CS student · Open-source contributor · Aspiring AI engineer</text>
+</g>
+</svg>
