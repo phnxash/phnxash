@@ -39,6 +39,19 @@ First-year **B.Tech Computer Science** student at **SRM University-AP** and an a
 <picture><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"></picture>
 <picture><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"></picture>
 <picture><img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"></picture>
+<picture><img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js"></picture>
+<picture><img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL"></picture>
+<picture><img src="https://img.shields.io/badge/PDF.js-B30B00?style=for-the-badge" alt="PDF.js"></picture>
+
+**Web apps and APIs**
+
+<picture><img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA"></picture>
+<picture><img src="https://img.shields.io/badge/IndexedDB-1F5F99?style=for-the-badge" alt="IndexedDB"></picture>
+<picture><img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script"></picture>
+<picture><img src="https://img.shields.io/badge/Gmail_API-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail API"></picture>
+<picture><img src="https://img.shields.io/badge/Google_Calendar_API-1A73E8?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Google Calendar API"></picture>
+<picture><img src="https://img.shields.io/badge/Google_OAuth-34A853?style=for-the-badge&logo=google&logoColor=white" alt="Google OAuth"></picture>
+<picture><img src="https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant"></picture>
 
 **Cloud and hosting**
 
@@ -46,15 +59,27 @@ First-year **B.Tech Computer Science** student at **SRM University-AP** and an a
 <picture><img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure"></picture>
 <picture><img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"></picture>
 <picture><img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"></picture>
+<picture><img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"></picture>
+<picture><img src="https://img.shields.io/badge/Cloudflare_D1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare D1"></picture>
 <picture><img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=black" alt="Netlify"></picture>
 <picture><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"></picture>
 <picture><img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render"></picture>
+
+**Testing and code quality**
+
+<picture><img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright"></picture>
+<picture><img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"></picture>
+<picture><img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint"></picture>
+<picture><img src="https://img.shields.io/badge/Ruff-261230?style=for-the-badge&logo=ruff&logoColor=D7FF64" alt="Ruff"></picture>
+<picture><img src="https://img.shields.io/badge/axe--core-5B2D90?style=for-the-badge" alt="axe-core"></picture>
 
 **Tools**
 
 <picture><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></picture>
 <picture><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"></picture>
-<picture><img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright"></picture>
+<picture><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"></picture>
+<picture><img src="https://img.shields.io/badge/GNU_Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white" alt="GNU Make"></picture>
+<picture><img src="https://img.shields.io/badge/pre--commit-1F2328?style=for-the-badge&logo=precommit&logoColor=FAB040" alt="pre-commit"></picture>
 
 ## 🚀 Featured: Smart Mail
 
