@@ -1,7 +1,4 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=phnxash"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=phnxash&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=phnxash&mode=dark&v=2026-11-11" width="100%" alt="Ashish Vegesna's repositories as a metro map, one line per language" />
-</picture></a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=phnxash"><picture><img src="./profile/metro-map.svg" width="100%" alt="Ashish Vegesna's repositories as a metro map, one line per language" /></picture></a>
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
@@ -24,8 +21,8 @@ First-year **B.Tech Computer Science** student at **SRM University-AP** and an a
 
 ## 🚇 Stations
 
-<a href="https://github.com/phnxash/codeowners-doctor"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=0&r=codeowners-doctor&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=0&r=codeowners-doctor&mode=dark&v=2026-11-11" width="49%" alt="codeowners-doctor: finds mistakes in GitHub CODEOWNERS files" /></picture></a> <a href="https://github.com/phnxash/contact-directory"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=1&r=contact-directory&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=1&r=contact-directory&mode=dark&v=2026-11-11" width="49%" alt="contact-directory: a contact directory in C" /></picture></a>
-<a href="https://github.com/phnxash/smart-mail"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=2&r=smart-mail&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=2&r=smart-mail&mode=dark&v=2026-11-11" width="49%" alt="smart-mail: a mail app that sorts your college inbox" /></picture></a> <a href="https://github.com/phnxash/c-learning-projects"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=3&r=c-learning-projects&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=3&r=c-learning-projects&mode=dark&v=2026-11-11" width="49%" alt="c-learning-projects: C practice programs" /></picture></a>
+<a href="https://github.com/phnxash/codeowners-doctor"><picture><img src="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=0&r=codeowners-doctor&mode=dark&v=2026-11-11" width="49%" alt="codeowners-doctor: finds mistakes in GitHub CODEOWNERS files" /></picture></a> <a href="https://github.com/phnxash/contact-directory"><picture><img src="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=1&r=contact-directory&mode=dark&v=2026-11-11" width="49%" alt="contact-directory: a contact directory in C" /></picture></a>
+<a href="https://github.com/phnxash/smart-mail"><picture><img src="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=2&r=smart-mail&mode=dark&v=2026-11-11" width="49%" alt="smart-mail: a mail app that sorts your college inbox" /></picture></a> <a href="https://github.com/phnxash/c-learning-projects"><picture><img src="https://www.gitskins.com/api/section/metro-card?username=phnxash&i=3&r=c-learning-projects&mode=dark&v=2026-11-11" width="49%" alt="c-learning-projects: C practice programs" /></picture></a>
 
 ## 🛠️ Tech stack
 
