@@ -6,7 +6,7 @@
 
 First-year **B.Tech Computer Science** student at **SRM University-AP** and an aspiring AI engineer. I learn by building things and by fixing real problems in open-source projects.
 
-**6 merged pull requests in 6 projects** · **[A live app you can try](https://smart-mail-app-n3nd.onrender.com/#tester)** · **A GitHub Action for CODEOWNERS files**
+**8 merged pull requests in 7 projects** · **[A live app you can try](https://smart-mail-app-n3nd.onrender.com/#tester)** · **A GitHub Action for CODEOWNERS files**
 
 ## 💖 Sponsored
 
@@ -105,6 +105,8 @@ Finds mistakes in GitHub CODEOWNERS files before they silently stop review reque
 
 | Project | What I fixed |
 | --- | --- |
+| NextCommunity | [Code Breaker skill tiles never falling](https://github.com/NextCommunity/NextCommunity.github.io/pull/752) |
+| Apache iceberg-go | [Table properties and refs printing in random order](https://github.com/apache/iceberg-go/pull/3050) |
 | hestiacp | [Missing names in the activity log](https://github.com/hestiacp/hestiacp/pull/6236) |
 | openstatus | [Imported maintenance updates running together](https://github.com/openstatusHQ/openstatus/pull/3330) |
 | NextCommunity | [A tie being shown as a win](https://github.com/NextCommunity/NextCommunity.github.io/pull/731) |
